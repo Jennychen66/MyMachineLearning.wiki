@@ -50,3 +50,5 @@ console.log(plusDouble);`
 `
 
 ![capture](https://user-images.githubusercontent.com/39254430/40640217-a8cf0188-6347-11e8-9497-ee66450673eb.PNG) 
+
+[ES6 export&import](https://www.cnblogs.com/diligenceday/p/5503777.html)
