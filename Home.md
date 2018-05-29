@@ -7,7 +7,7 @@ Welcome to the MyMachineLearning wiki!
 
 The material record for my learning 
 1. The official website of Tensorflow.js https://js.tensorflow.org/ 
-2. 
+2. [Learning tensorFolw.js Zhihu](https://www.xttblog.com/?p=2611)
 
 
 - - - 
