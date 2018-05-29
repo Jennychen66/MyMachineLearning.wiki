@@ -24,9 +24,13 @@ The material record for my learning
 `npm install --save-dev babel-cli`
 
    You can also folow the 2-3 steps of this link http://babeljs.io/docs/setup/#installation , it's the same with what I was saying up there.
-     
+    ![capture](https://user-images.githubusercontent.com/39254430/40640106-2896661e-6347-11e8-9ba6-8698fb7a606c.PNG)
+![capture1](https://user-images.githubusercontent.com/39254430/40640140-53470db4-6347-11e8-934e-2d9fb13e5c10.PNG)
+
 
     II) follow the 4. configration step of this link https://blog.csdn.net/suwu150/article/details/77198968 , after that we can convert ES6 to compile as ES5.
+![capture2](https://user-images.githubusercontent.com/39254430/40640172-7f4f08ee-6347-11e8-913d-d9fb83b38045.PNG)
+![capture3](https://user-images.githubusercontent.com/39254430/40640202-97c2ce10-6347-11e8-9593-c31b83eb6002.PNG)
     III) Add a tensorflow.js file inside a js foler inside this project folder , add the following code 
 `var num = [1, 2, 3, 4];  
 var plusDouble = num.map(function (item) {  
@@ -44,3 +48,5 @@ console.log(plusDouble);`
 `[ 2, 4, 6, 8 ]
 [ 2, 4, 6, 8 ]
 `
+
+![capture](https://user-images.githubusercontent.com/39254430/40640217-a8cf0188-6347-11e8-9497-ee66450673eb.PNG) 
