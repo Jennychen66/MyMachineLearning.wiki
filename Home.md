@@ -12,6 +12,7 @@ The material record for my learning
 
 - - - 
 ###  How to compile and build a Javascript code from a command line
+**babel**
 
     1) we can use babel to compile Javascript, the official site is http://babeljs.io/docs/setup/#installation 
     2) Install 
@@ -52,3 +53,8 @@ console.log(plusDouble);`
 ![capture](https://user-images.githubusercontent.com/39254430/40640217-a8cf0188-6347-11e8-9497-ee66450673eb.PNG) 
 
 [ES6 export&import](https://www.cnblogs.com/diligenceday/p/5503777.html)
+
+**node**
+
+We can use node to directly run js code.
+![capture](https://user-images.githubusercontent.com/39254430/40641932-018aac7c-634e-11e8-8ac8-abe9bfe724b7.PNG)
